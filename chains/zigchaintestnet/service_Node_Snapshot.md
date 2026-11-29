@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8916057_v6.1.0_20261128T0918Z.tar.lz4)** | Sat Nov 28 2026 09:18:00 UTC | `zig-test-2` | 434M | 8916057 | `v6.1.0` | `goleveldb` | `60b87a70600f9416e59592710d14421e29c3a290fbfd625973775b4d61c2c245` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8907288_v6.1.0_20261127T1939Z.tar.lz4)** | Fri Nov 27 2026 19:39:00 UTC | `zig-test-2` | 439M | 8907288 | `v6.1.0` | `goleveldb` | `883768b234f58075a69060797e60b26ca6cd5a0c1597416b27bc9e36169b937b` |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8931342_v6.1.0_20261129T0907Z.tar.lz4)** | Sun Nov 29 2026 09:07:00 UTC | `zig-test-2` | 439M | 8931342 | `v6.1.0` | `goleveldb` | `1339af19964112284fa6b576fa77df43dde6cd4edeb0fbc4b15471a2415a1228` |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8923054_v6.1.0_20261128T2012Z.tar.lz4)** | Sat Nov 28 2026 20:12:00 UTC | `zig-test-2` | 434M | 8923054 | `v6.1.0` | `goleveldb` | `0cc9ff827cb7eb88e3d8f8cbc9f345bb81a29da2bf4c3eaa5707a33d85a9f32f` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8916057_v6.1.0_20261128T0918Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8931342_v6.1.0_20261129T0907Z.tar.lz4"
 cd $HOME/.zigchain
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -37,7 +37,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8916057_v6.1.0_20261128T0918Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_8931342_v6.1.0_20261129T0907Z.tar.lz4"
 cd $HOME/.zigchain
 sudo systemctl stop zigchaind
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
