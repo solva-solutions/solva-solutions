@@ -1,15 +1,15 @@
 {
   "network": "neutron-1",
-  "height": "62438866",
+  "height": "62451079",
   "type": "pruned",
   "mirror": "EU",
-  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62438866_v11.4.0_20261129T1507Z.tar.lz4",
-  "filename": "neutron-1_62438866_v11.4.0_20261129T1507Z.tar.lz4",
-  "date": "2026-11-29 15:07",
+  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62451079_v11.4.0_20261130T1509Z.tar.lz4",
+  "filename": "neutron-1_62451079_v11.4.0_20261130T1509Z.tar.lz4",
+  "date": "2026-11-30 15:09",
   "version": "v11.4.0",
-  "timestamp": "2026-11-29T15:07:00Z",
+  "timestamp": "2026-11-30T15:09:00Z",
   "database": "goleveldb",
-  "size": "13G",
-  "checksum": "c6a4bc37dcf7abd55975b8741e87a2a71b277d87ff42cf8ceb61b0019d01c767",
+  "size": "15G",
+  "checksum": "b98fd4318630f492b2c7272aa34b423dd007c0e328eeba652b017efab2449c3a",
   "provider": "Solva"
 }
