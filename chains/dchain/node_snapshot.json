@@ -1,15 +1,15 @@
 {
   "network": "dchain-1",
-  "height": "720936",
+  "height": "746572",
   "type": "pruned",
   "mirror": "EU",
-  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_720936_v1.0.0-rc.4_20261201T1741Z.tar.lz4",
-  "filename": "dchain-1_720936_v1.0.0-rc.4_20261201T1741Z.tar.lz4",
-  "date": "2026-12-01 17:41",
+  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_746572_v1.0.0-rc.4_20261202T1736Z.tar.lz4",
+  "filename": "dchain-1_746572_v1.0.0-rc.4_20261202T1736Z.tar.lz4",
+  "date": "2026-12-02 17:36",
   "version": "v1.0.0-rc.4",
-  "timestamp": "2026-12-01T17:41:00Z",
+  "timestamp": "2026-12-02T17:36:00Z",
   "database": "goleveldb",
-  "size": "16M",
-  "checksum": "7313ddb3452792f04a852c0f5dc55c473827da40c5499123dc0cf7682ab41377",
+  "size": "11M",
+  "checksum": "5fec141669d3c6f71f77f9fe3d5fe0cc57f51f45593faf3a2a3bb833f8491a11",
   "provider": "Solva"
 }
