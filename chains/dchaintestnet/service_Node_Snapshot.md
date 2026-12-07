@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1333738_v1.1.0_20261207T2102Z.tar.lz4)** | Mon Dec 07 2026 21:02:00 UTC | `test-theodoric-3` | 3.2G | 1333738 | `v1.1.0` | `goleveldb` | `86d0ddeb83ffa84fd7c214d6f513036ef1855991a3e28ca2d377a04875fce294` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1321398_v1.1.0_20261207T1032Z.tar.lz4)** | Mon Dec 07 2026 10:32:00 UTC | `test-theodoric-3` | 3.2G | 1321398 | `v1.1.0` | `goleveldb` | `4f9ed1b2faa47a9f4a223efdc7ec19f4020602763c309f08a5f75fb1a4f5339b` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1023856_v1.0.0-rc.3_20261126T2102Z.tar.lz4)** | Thu Nov 26 2026 21:02:00 UTC | `test-theodoric-3` | 3.1G | 1023856 | `v1.0.0-rc.3` | `goleveldb` | `851e56af84e2681fe3e7061412cb39c87f03921ac7540346f50d2c0bc5ad77ac` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1321398_v1.1.0_20261207T1032Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1333738_v1.1.0_20261207T2102Z.tar.lz4"
 cd $HOME/.dchain
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -37,7 +37,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1321398_v1.1.0_20261207T1032Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1333738_v1.1.0_20261207T2102Z.tar.lz4"
 cd $HOME/.dchain
 sudo systemctl stop dchain
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
