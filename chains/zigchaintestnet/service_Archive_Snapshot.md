@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | snapshot type |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | ------------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/archive/zigchaintestnet/zig-test-2_9106616_archive_v6.1.0_20261210T1755Z.tar.lz4)** | Thu Dec 10 2026 17:55:00 UTC | `zig-test-2` | 1.6T | 9106616 | `v6.1.0` | `goleveldb` | `archive` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/archive/zigchaintestnet/zig-test-2_8998660_archive_v6.1.0_20261203T1755Z.tar.lz4)** | Thu Dec 03 2026 17:55:00 UTC | `zig-test-2` | 1.6T | 8998660 | `v6.1.0` | `goleveldb` | `archive` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/archive/zigchaintestnet/zig-test-2_8782982_archive_v6.0.0_20261119T1755Z.tar.lz4)** | Thu Nov 19 2026 17:55:00 UTC | `zig-test-2` | 1.6T | 8782982 | `v6.0.0` | `goleveldb` | `archive` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified. Recommended for archive snapshots.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/archive/zigchaintestnet/zig-test-2_8998660_archive_v6.1.0_20261203T1755Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/archive/zigchaintestnet/zig-test-2_9106616_archive_v6.1.0_20261210T1755Z.tar.lz4"
 cd $HOME/.zigchain
 sudo systemctl stop zigchaind
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
