@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62585245_v11.5.0_20261211T1508Z.tar.lz4)** | Fri Dec 11 2026 15:08:00 UTC | `neutron-1` | 14G | 62585245 | `v11.5.0` | `goleveldb` | `0e6566c346290581b560485cdebcf1805fd35a5235b83e1a94d910c5974dfc90` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62585119_v11.4.0_20261211T1446Z.tar.lz4)** | Fri Dec 11 2026 14:46:00 UTC | `neutron-1` | 14G | 62585119 | `v11.4.0` | `goleveldb` | `391f8dbd40a49167cc79ca5c842fe8162b87f9d6ba8adf91fc66b8005123ffc8` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62573106_v11.4.0_20261210T1509Z.tar.lz4)** | Thu Dec 10 2026 15:09:00 UTC | `neutron-1` | 13G | 62573106 | `v11.4.0` | `goleveldb` | `11a307938d5ba4e4e6432c72ca5110cee2e0b6f0dc826c9e5c174cd287072535` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62585119_v11.4.0_20261211T1446Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62585245_v11.5.0_20261211T1508Z.tar.lz4"
 cd $HOME/.neutrond
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -37,7 +37,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62585119_v11.4.0_20261211T1446Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/neutron/neutron-1_62585245_v11.5.0_20261211T1508Z.tar.lz4"
 cd $HOME/.neutrond
 sudo systemctl stop neutrond
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
