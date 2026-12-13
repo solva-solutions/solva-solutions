@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34308983_pebbledb_v29.2.0_20261213T1006Z.tar.lz4)** | Sun Dec 13 2026 10:06:00 UTC | `cosmoshub-4` | 11G | 34308983 | `v29.2.0` | `pebbledb` | `8ae999e9d0d40b564096f5eee8e923a91aeca668aa3e49b3f362a2a79f56ee63` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34300999_pebbledb_v29.2.0_20261212T2138Z.tar.lz4)** | Sat Dec 12 2026 21:38:00 UTC | `cosmoshub-4` | 11G | 34300999 | `v29.2.0` | `pebbledb` | `76a7af4263600de389eaf38b99ec4b9c78bd5bc17e6e3669c0bb9382243baf25` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34293220_pebbledb_v29.2.0_20261212T0929Z.tar.lz4)** | Sat Dec 12 2026 09:29:00 UTC | `cosmoshub-4` | 12G | 34293220 | `v29.2.0` | `pebbledb` | `d1aa3f057b10fcd6b612dc739c70857a1f7c03063bc15d5d2320e965e2df0d21` |
 
 ---
 
@@ -17,7 +17,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34300999_pebbledb_v29.2.0_20261212T2138Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34308983_pebbledb_v29.2.0_20261213T1006Z.tar.lz4"
 cd $HOME/.gaia
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -39,7 +39,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34300999_pebbledb_v29.2.0_20261212T2138Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34308983_pebbledb_v29.2.0_20261213T1006Z.tar.lz4"
 cd $HOME/.gaia
 sudo systemctl stop gaiad
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
