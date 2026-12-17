@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1615412_v1.1.0_20261217T2102Z.tar.lz4)** | Thu Dec 17 2026 21:02:00 UTC | `test-theodoric-3` | 3.3G | 1615412 | `v1.1.0` | `goleveldb` | `64c67f57bcb28135343a30b26be10629910d264cc149e3dc96b29bd7eed89b3d` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1587246_v1.1.0_20261216T2102Z.tar.lz4)** | Wed Dec 16 2026 21:02:00 UTC | `test-theodoric-3` | 3.3G | 1587246 | `v1.1.0` | `goleveldb` | `4dbca9e4a29ab387c810cb76b0870a3029ab48be1d160f0b95aeaadd2a230f43` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1559127_v1.1.0_20261215T2102Z.tar.lz4)** | Tue Dec 15 2026 21:02:00 UTC | `test-theodoric-3` | 3.3G | 1559127 | `v1.1.0` | `goleveldb` | `cfb62e74dbb17cc74ef610d5281ae336dc6eb146401f1cd5e757ddaa3fe7db8c` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1587246_v1.1.0_20261216T2102Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1615412_v1.1.0_20261217T2102Z.tar.lz4"
 cd $HOME/.dchain
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -37,7 +37,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1587246_v1.1.0_20261216T2102Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1615412_v1.1.0_20261217T2102Z.tar.lz4"
 cd $HOME/.dchain
 sudo systemctl stop dchain
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
