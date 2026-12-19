@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30333256_v0.9.0_20261219T0157Z.tar.lz4)** | Sat Dec 19 2026 01:57:00 UTC | `pirin-1` | 492M | 30333256 | `v0.9.0` | `goleveldb` | `23e44c216b3f35bde42aac82b32e7ed74987d6fb0ba46c44d6e2461640b6b316` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30289311_v0.9.0_20261218T0157Z.tar.lz4)** | Fri Dec 18 2026 01:57:00 UTC | `pirin-1` | 493M | 30289311 | `v0.9.0` | `goleveldb` | `6a8d645fd4fc1f8080dd764910383b137fc1af594a71ee4140ae681e468455be` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30245054_v0.9.0_20261217T0157Z.tar.lz4)** | Thu Dec 17 2026 01:57:00 UTC | `pirin-1` | 491M | 30245054 | `v0.9.0` | `goleveldb` | `d7b180ec6739105111e4cc6b5355c613d1c9333d08dad085b5f0e13cf8d5cf38` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30289311_v0.9.0_20261218T0157Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30333256_v0.9.0_20261219T0157Z.tar.lz4"
 cd $HOME/.nolus
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -37,7 +37,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30289311_v0.9.0_20261218T0157Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30333256_v0.9.0_20261219T0157Z.tar.lz4"
 cd $HOME/.nolus
 sudo systemctl stop nolusd
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
