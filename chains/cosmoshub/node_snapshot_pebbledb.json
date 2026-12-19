@@ -1,15 +1,15 @@
 {
   "network": "cosmoshub-4",
-  "height": "34392964",
+  "height": "34401112",
   "type": "pruned",
   "mirror": "EU",
-  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34392964_pebbledb_v29.2.0_20261218T2122Z.tar.lz4",
-  "filename": "cosmoshub-4_34392964_pebbledb_v29.2.0_20261218T2122Z.tar.lz4",
-  "date": "2026-12-18 21:22",
+  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/cosmoshub/cosmoshub-4_34401112_pebbledb_v29.2.0_20261219T1006Z.tar.lz4",
+  "filename": "cosmoshub-4_34401112_pebbledb_v29.2.0_20261219T1006Z.tar.lz4",
+  "date": "2026-12-19 10:06",
   "version": "v29.2.0",
-  "timestamp": "2026-12-18T21:22:00Z",
+  "timestamp": "2026-12-19T10:06:00Z",
   "database": "pebbledb",
   "size": "11G",
-  "checksum": "d09f13fa4c6869d13be7f35dec24118354d1d27043a518ae0bd88831f1f0614d",
+  "checksum": "13c95920f7c355556617b145a1b96cb97878bb235dafc2353a2ab58bd51e9c13",
   "provider": "Solva"
 }
