@@ -1,15 +1,15 @@
 {
   "network": "pirin-1",
-  "height": "30552760",
+  "height": "30596756",
   "type": "pruned",
   "mirror": "EU",
-  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30552760_v0.9.0_20261224T0157Z.tar.lz4",
-  "filename": "pirin-1_30552760_v0.9.0_20261224T0157Z.tar.lz4",
-  "date": "2026-12-24 01:57",
+  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/nolus/pirin-1_30596756_v0.9.0_20261225T0157Z.tar.lz4",
+  "filename": "pirin-1_30596756_v0.9.0_20261225T0157Z.tar.lz4",
+  "date": "2026-12-25 01:57",
   "version": "v0.9.0",
-  "timestamp": "2026-12-24T01:57:00Z",
+  "timestamp": "2026-12-25T01:57:00Z",
   "database": "goleveldb",
   "size": "491M",
-  "checksum": "ca773652c0191cd7c2351df9c171390914acd7231f15228774792d79325453a3",
+  "checksum": "0054fb1baccbdbbb078425bb3ac3d20bdf326330212ce6bfa74f02b1980bcfb4",
   "provider": "Solva"
 }
