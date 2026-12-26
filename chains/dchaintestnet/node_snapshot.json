@@ -1,15 +1,15 @@
 {
   "network": "test-theodoric-3",
-  "height": "1840776",
+  "height": "1868923",
   "type": "pruned",
   "mirror": "EU",
-  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1840776_v1.1.0_20261225T2102Z.tar.lz4",
-  "filename": "test-theodoric-3_1840776_v1.1.0_20261225T2102Z.tar.lz4",
-  "date": "2026-12-25 21:02",
+  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/dchaintestnet/test-theodoric-3_1868923_v1.1.0_20261226T2102Z.tar.lz4",
+  "filename": "test-theodoric-3_1868923_v1.1.0_20261226T2102Z.tar.lz4",
+  "date": "2026-12-26 21:02",
   "version": "v1.1.0",
-  "timestamp": "2026-12-25T21:02:00Z",
+  "timestamp": "2026-12-26T21:02:00Z",
   "database": "goleveldb",
-  "size": "3.4G",
-  "checksum": "de370954f1aca317d189b64fdb710279cd5b07a66bd20499403744afe7ea88c8",
+  "size": "3.5G",
+  "checksum": "85e7d852aa1b0df752e6e5e0773081ca52af3149a10e776095a7c0b39a98e836",
   "provider": "Solva"
 }
