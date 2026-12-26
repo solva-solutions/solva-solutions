@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | snapshot type |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | ------------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/archive/neutron/neutron-1_62742072_archive_v11.5.0_20261224T1000Z.tar.lz4)** | Thu Dec 24 2026 10:00:00 UTC | `neutron-1` | 19T | 62742072 | `v11.5.0` | `goleveldb` | `archive` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/archive/neutron/neutron-1_62570480_archive_v11.4.0_20261210T1000Z.tar.lz4)** | Thu Dec 10 2026 10:00:00 UTC | `neutron-1` | 19T | 62570480 | `v11.4.0` | `goleveldb` | `archive` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/archive/neutron/neutron-1_62399681_archive_v11.4.0_20261126T1000Z.tar.lz4)** | Thu Nov 26 2026 10:00:00 UTC | `neutron-1` | 19T | 62399681 | `v11.4.0` | `goleveldb` | `archive` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified. Recommended for archive snapshots.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/archive/neutron/neutron-1_62570480_archive_v11.4.0_20261210T1000Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/archive/neutron/neutron-1_62742072_archive_v11.5.0_20261224T1000Z.tar.lz4"
 cd $HOME/.neutrond
 sudo systemctl stop neutrond
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
