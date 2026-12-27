@@ -1,15 +1,15 @@
 {
   "network": "zigchain-1",
-  "height": "14843197",
+  "height": "14863811",
   "type": "pruned",
   "mirror": "EU",
-  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14843197_v6.3.0_20261226T1448Z.tar.lz4",
-  "filename": "zigchain-1_14843197_v6.3.0_20261226T1448Z.tar.lz4",
-  "date": "2026-12-26 14:48",
+  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14863811_v6.3.0_20261227T0921Z.tar.lz4",
+  "filename": "zigchain-1_14863811_v6.3.0_20261227T0921Z.tar.lz4",
+  "date": "2026-12-27 09:21",
   "version": "v6.3.0",
-  "timestamp": "2026-12-26T14:48:00Z",
+  "timestamp": "2026-12-27T09:21:00Z",
   "database": "goleveldb",
   "size": "2.5G",
-  "checksum": "5b41f7eaf608adf73211ba2d9e88590d17407cc1d6223d2581845c09d9c2b07e",
+  "checksum": "ed93beca44b91f939de6b2ccbec653de2fa583b1e85e6ef3dd613b21c124eeb3",
   "provider": "Solva"
 }
