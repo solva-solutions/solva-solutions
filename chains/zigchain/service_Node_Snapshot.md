@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14917233_v6.3.0_20261229T0922Z.tar.lz4)** | Tue Dec 29 2026 09:22:00 UTC | `zigchain-1` | 2.5G | 14917233 | `v6.3.0` | `goleveldb` | `5d448411772f69965aa2ac0a9624599473d611194afd787fac3e25f6aaf53d40` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14896535_v6.3.0_20261228T1447Z.tar.lz4)** | Mon Dec 28 2026 14:47:00 UTC | `zigchain-1` | 2.5G | 14896535 | `v6.3.0` | `goleveldb` | `780221577695d4c9b1b8658e1e9db8feeeeb26ff5e041cdd4e1db3661565e353` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14863811_v6.3.0_20261227T0921Z.tar.lz4)** | Sun Dec 27 2026 09:21:00 UTC | `zigchain-1` | 2.5G | 14863811 | `v6.3.0` | `goleveldb` | `ed93beca44b91f939de6b2ccbec653de2fa583b1e85e6ef3dd613b21c124eeb3` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14896535_v6.3.0_20261228T1447Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14917233_v6.3.0_20261229T0922Z.tar.lz4"
 cd $HOME/.zigchain
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -37,7 +37,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14896535_v6.3.0_20261228T1447Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/zigchain/zigchain-1_14917233_v6.3.0_20261229T0922Z.tar.lz4"
 cd $HOME/.zigchain
 sudo systemctl stop zigchaind
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
