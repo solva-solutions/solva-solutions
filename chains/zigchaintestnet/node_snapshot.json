@@ -1,15 +1,15 @@
 {
   "network": "zig-test-2",
-  "height": "9416080",
+  "height": "9425072",
   "type": "pruned",
   "mirror": "EU",
-  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_9416080_v6.3.0_20261230T1939Z.tar.lz4",
-  "filename": "zig-test-2_9416080_v6.3.0_20261230T1939Z.tar.lz4",
-  "date": "2026-12-30 19:39",
+  "url": "https://dl-eu1.solva.solutions/SNAPSHOTS/zigchaintestnet/zig-test-2_9425072_v6.3.0_20261231T0939Z.tar.lz4",
+  "filename": "zig-test-2_9425072_v6.3.0_20261231T0939Z.tar.lz4",
+  "date": "2026-12-31 09:39",
   "version": "v6.3.0",
-  "timestamp": "2026-12-30T19:39:00Z",
+  "timestamp": "2026-12-31T09:39:00Z",
   "database": "goleveldb",
-  "size": "433M",
-  "checksum": "b0df9f78262db9ceee454bc2d2b38a714e838a0edcc3ec8f29d95771ae555230",
+  "size": "434M",
+  "checksum": "ebf3c278411f40cc04fa00a37fbdd4cfcdb9156ee8a2521747f5109cda3c6830",
   "provider": "Solva"
 }
