@@ -4,8 +4,8 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 
 | DOWNLOAD | date | chain id | size | height | version | database | checksum |
 | -------- | ---- | -------- | ---- | ------ | ------- | -------- | -------- |
+| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_1537133_v1.1.0_20270102T1736Z.tar.lz4)** | Sat Jan 02 2027 17:36:00 UTC | `dchain-1` | 5.8M | 1537133 | `v1.1.0` | `goleveldb` | `84f943bda7a452767673dbde4d1918a57249a25516d9891f2aec65d8e5f205ad` |
 | **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_1511688_v1.1.0_20270101T1741Z.tar.lz4)** | Fri Jan 01 2027 17:41:00 UTC | `dchain-1` | 12M | 1511688 | `v1.1.0` | `goleveldb` | `b2f903dd051169cd2545f3e6e01022040ed785a0a82730bb67aabb3fd6ffa557` |
-| **[DOWNLOAD](https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_1486155_v1.1.0_20261231T1741Z.tar.lz4)** | Thu Dec 31 2026 17:41:00 UTC | `dchain-1` | 6.2M | 1486155 | `v1.1.0` | `goleveldb` | `38213ed544c723082a863bb8283969fbe0ef50556b4587d9b4ea82e0d08bce21` |
 
 ---
 
@@ -15,7 +15,7 @@ Browse all snapshots at [snapshots.solva.solutions](https://snapshots.solva.solu
 Downloads the snapshot and verifies its SHA-256 checksum before touching your node, then stops the node, extracts the snapshot while keeping your `priv_validator_state.json` and starts the node again. Needs free disk space for the archive plus the extracted data.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_1511688_v1.1.0_20270101T1741Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_1537133_v1.1.0_20270102T1736Z.tar.lz4"
 cd $HOME/.dchain
 wget -O snapshot.tar.lz4 "$URL"
 wget -O snapshot.tar.lz4.sha256 "$URL.sha256"
@@ -37,7 +37,7 @@ fi
 Downloads and extracts in a single pass while keeping your `priv_validator_state.json`, so no extra disk space is needed, but the checksum can't be verified.
 ```sh
 sudo apt install -y wget lz4
-URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_1511688_v1.1.0_20270101T1741Z.tar.lz4"
+URL="https://dl-eu1.solva.solutions/SNAPSHOTS/dchain/dchain-1_1537133_v1.1.0_20270102T1736Z.tar.lz4"
 cd $HOME/.dchain
 sudo systemctl stop dchain
 cp ./data/priv_validator_state.json ./priv_validator_state.json.tmp
